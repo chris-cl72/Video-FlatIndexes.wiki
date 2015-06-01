@@ -1,8 +1,18 @@
 Welcome to the Video-FlatIndexes wiki!
 
-Installer au préalable node.js (exemple sur Ubuntu) :
-sudo apt-get install git npm nodejs-legacy
-
-Une fois Video-FlatIndexes téléchargé, se placer dans le dossier Video-FlatIndexes puis exécuter "npm update" et lancer l'application "PORT=3000 NODE_ENV=development nodejs app.js".
+sudo apt-get install nodejs git npm
+git clone https://github.com/chris-cl72/Video-FlatIndexes.git
+cd Video-FlatIndexes/
+npm update
+git config --global user.email "christophe.lambert.cl72@gmail.com"
+git add --all .
+git commit -m"search"
+git push https://github.com/chris-cl72/Video-FlatIndexes.git master
+ 
+vi ./app/models/entities/videos.json
+rm -Rf ./private/files/films
+rm -Rf ./private/files/series
+ 
+PORT=3000 nodejs ./app.js
 
 Se connecter avec un navigateur Web à l'adresse http://localhost:3000/Videos
