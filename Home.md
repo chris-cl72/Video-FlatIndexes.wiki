@@ -1,5 +1,5 @@
-Welcome to the Video-FlatIndexes wiki!
-Commandes d'installation sous Ubuntu :
+# Video-FlatIndexes
+## Commandes d'installation sous Ubuntu
 <pre>
 sudo apt-get install nodejs git npm
 git clone https://github.com/chris-cl72/Video-FlatIndexes.git
@@ -18,4 +18,5 @@ rm -Rf ./private/files/series
 # Lancer l'application  
 PORT=3000 nodejs ./app.js
 </pre>
+## Utilisation
 Se connecter avec un navigateur Web à l'adresse http://localhost:3000/Videos
