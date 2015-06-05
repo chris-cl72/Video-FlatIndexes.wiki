@@ -9,8 +9,7 @@ npm update
 vi ./app/models/entities/acl.json
 # Configurer les dossiers de travail
 vi ./app/models/entities/videos.json
-mkdir -p ./private/files/films
-mkdir -p ./private/files/series
+mkdir -p ./private/files
 # Lancer l'application  
 PORT=3000 nodejs ./app.js
 </pre>
