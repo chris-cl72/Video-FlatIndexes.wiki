@@ -5,10 +5,6 @@ sudo apt-get install nodejs git npm
 git clone https://github.com/chris-cl72/Video-FlatIndexes.git
 cd Video-FlatIndexes/
 npm update
-git config --global user.email "christophe.lambert.cl72@gmail.com"
-git add --all .
-git commit -m"search"
-git push https://github.com/chris-cl72/Video-FlatIndexes.git master
 # Déclarer des utilisateurs 
 vi ./app/models/entities/acl.json
 # Configurer les dossiers de travail
