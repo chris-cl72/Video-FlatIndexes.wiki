@@ -31,7 +31,7 @@ PORT=3000 nodejs ./app.js
 <pre>
 cd Video-FlatIndexes
 sudo cp ./up-start/Video-FlatIndexes.conf /etc/init/Video-FlatIndexes.conf
-# Remplacer ligne 24 du fichier /etc/init/Video-FlatIndexes.conf : "/home/chris/Video-FlatIndexes" par l'emplacement effectif de votre application et "--chuid chris" par "--chuid <nom_utilisateur>"
+# Remplacer ligne 24 du fichier /etc/init/Video-FlatIndexes.conf : "/home/chris/Video-FlatIndexes" par l'emplacement effectif de votre application et "--chuid chris" par "--chuid nom_utilisateur_de_lancement"
 sudo service Video-FlatIndexes start
 </pre>
 
