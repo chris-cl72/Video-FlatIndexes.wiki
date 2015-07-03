@@ -19,7 +19,8 @@ Cette étape permet d'effectuer une indexation de l'ensemble de vos films (fichi
 A l'issue de la phase d'indexation les vidéos sont déplacées dans le dossier "films" défini, en respectant une arborescence physique par "genre".
 <pre>
 cd Video-FlatIndexes
-nodejs ./importFilms.js /ancien_dossier_de_films /nouveau_dossiers_de_films
+nodejs ./importFilms.js /ancien_dossier_de_films /nouveau_dossier_de_films
+# Exemple : nodejs ./importFilms.js /media/disk1 /media/disk/Vidéos/films
 </pre>
 
 ## Lancement manuel de l'application
