@@ -5,7 +5,8 @@ sudo apt-get install nodejs git npm
 git clone https://github.com/chris-cl72/Video-FlatIndexes.git
 cd Video-FlatIndexes/
 npm update
-# Déclarer des utilisateurs 
+# Déclarer des utilisateurs
+# Si config.mode='crypt' alors "password" est un hash de type sha1 (cf. : http://www.sha1-online.com) 
 vi ./app/models/entities/acl.json
 # Configurer les dossiers de travail
 vi ./app/models/entities/videos.json
