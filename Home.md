@@ -30,7 +30,8 @@ PORT=3000 nodejs ./app.js
 ## Lancement automatique de l'application
 <pre>
 cd Video-FlatIndexes
-cp 
+sudo cp ./up-start/Video-FlatIndexes.conf /etc/init/Video-FlatIndexes.conf
+sudo service Video-FlatIndexes start
 </pre>
 
 ## Utilisation
