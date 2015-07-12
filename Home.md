@@ -39,3 +39,9 @@ sudo service Video-FlatIndexes start
 
 ## Utilisation
 Se connecter avec un navigateur Web à l'adresse http://localhost:3000/Videos
+
+## Mettre à jour sa version
+<pre>
+cd Video-FlatIndexes
+git pull https://github.com/chris-cl72/Video-FlatIndexes.git master
+</pre>
