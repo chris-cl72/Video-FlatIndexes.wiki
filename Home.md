@@ -45,3 +45,15 @@ Se connecter avec un navigateur Web à l'adresse http://localhost:3000/Videos
 cd Video-FlatIndexes
 git pull https://github.com/chris-cl72/Video-FlatIndexes.git master
 </pre>
+
+## Monter un disque amovible au démarrage
+<pre>
+# Récupérer l'UUID du disque
+blkid
+   ...
+   /dev/sdd5: LABEL="teraVideos" UUID="14ad90ea-6333-4dd8-bb3f-4cb6dd50bc2f" SEC_TYPE="ext2" TYPE="ext3" 
+sudo mkdir /media/teraVideos
+sudo echo "UUID=14ad90ea-6333-4dd8-bb3f-4cb6dd50bc2f /media/teraVideos ext3 rw 0 0" >> /etc/fstab
+<pre>
+
+<pre>
