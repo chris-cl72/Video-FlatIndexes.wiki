@@ -55,3 +55,10 @@ blkid
 sudo mkdir /media/teraVideos
 sudo echo "UUID=14ad90ea-6333-4dd8-bb3f-4cb6dd50bc2f /media/teraVideos ext3 rw 0 0" >> /etc/fstab
 </pre>
+
+## Classer des films dans une catégorie
+Pour cela, ajouter le mot clé "Groups" dans le fichier d'indexation ".desc" ciblé.
+Exemple pour associer le film "nausica" aux catégories (Groups) "Miazaki" et "Studio ghibli" ....
+<pre>
+echo "Groups|Miyazaki,Studio ghibli" >> ./films/genre/Animation/.nausica.la.vallee.du.vent.mkv.desc
+</pre>
