@@ -3,7 +3,7 @@
 ### L'indexation
   * Recherche dans un dossier défini les fichiers d'extension .avi ou .mkv
   * Pour chaque fichier Vidéo trouvé une recherche d'information (Titre du film, genre, synopsis...) est effectuée en utilisant le nom du fichier. A partir de celui-ci on extrait les mots clés de recherche sur la base du séparateur "." sans prendre en compte l'extension du fichier (il est conseillé de remplacer l'espace par un point dans les noms de fichiers)
-  * Plusieurs choix d'indexation peut alors être proposé pour chaque fichier Vidéo. La confirmation d'un choix entraine la création (dans le cas d'une indexation positive) d'un fichier ".{filename}.desc" et ".{filname}>.jpg" correspondant respectivement au fichier de stockage des données d'indexation et à la jaquette du film. Enfin ces 3 fichiers sont alors placer (déplacement du fichier Vidéo) physiquement dans une arborescence de dossiers triés par Genre (Action, Animation ...)
+  * Plusieurs choix d'indexation peut alors être proposé pour chaque fichier Vidéo. La confirmation d'un choix entraine la création (dans le cas d'une indexation positive) d'un fichier ".{filename}.desc" et ".{filname}.jpg" correspondant respectivement au fichier de stockage des données d'indexation et à la jaquette du film. Enfin ces 3 fichiers sont alors placer (déplacement du fichier Vidéo) physiquement dans une arborescence de dossiers triés par Genre (Action, Animation ...)
 
 ## Commandes d'installation sous Ubuntu
 <pre>
