@@ -62,3 +62,31 @@ Exemple pour associer le film "nausica" aux catégories (Groups) "Miazaki" et "S
 <pre>
 echo "Groups|Miyazaki,Studio ghibli" >> ./films/genre/Animation/.nausica.la.vallee.du.vent.mkv.desc
 </pre>
+
+## Sécuriser son accès depuis internet (mise en place du HTTPS)
+<pre>
+sudo apt-get install nginx
+sudo mkdir /etc/nginx/ssl
+
+# Transférer dans /etc/nginx/ssl votre certificat SSL "monhost.fr.crt" et sa clé privée "monhost.fr.key"
+
+# Exemple de configuration nginx
+vi /etc/nginx/sites-available/default 
+server {
+	listen 3001;
+        ssl on;
+	ssl_certificate /etc/nginx/ssl/monhost.fr.crt;
+	ssl_certificate_key /etc/nginx/ssl/monhost.fr.key;
+	root /dev/null;
+	index index.html index.htm;
+
+	# Make site accessible from http://localhost/
+	server_name monhost.fr;
+
+	location / {
+		proxy_pass http://127.0.0.1:3000;
+	}
+}
+
+sudo service nginx restart
+</pre>
