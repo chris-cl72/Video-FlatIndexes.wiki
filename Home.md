@@ -1,8 +1,8 @@
 # Video-FlatIndexes
 ## Principe de fonctionnement
 ### L'indexation
-  Recherche dans un dossier défini les fichiers d'extension .avi ou .mkv
-  Pour chaque fichier Vidéo trouvé une recherche d'information (Titre du film, genre, synopsis...) est effectuée en utilisant le nom du fichier. A partir de celui-ci on extrait les mots clés de recherche sur la base du séparateur "." sans prendre en compte l'extension du fichier (il est conseillé de remplacer l'espace par un point dans les noms de fichiers).
+  * Recherche dans un dossier défini les fichiers d'extension .avi ou .mkv
+  * Pour chaque fichier Vidéo trouvé une recherche d'information (Titre du film, genre, synopsis...) est effectuée en utilisant le nom du fichier. A partir de celui-ci on extrait les mots clés de recherche sur la base du séparateur "." sans prendre en compte l'extension du fichier (il est conseillé de remplacer l'espace par un point dans les noms de fichiers).
 
 ## Commandes d'installation sous Ubuntu
 <pre>
