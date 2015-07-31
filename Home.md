@@ -20,13 +20,15 @@ mkdir -p ./private/files
 
 </pre>
 
-## Importation de vos films
+## Importation de vos films ou séries
 Cette étape permet d'effectuer une indexation de l'ensemble de vos films (fichiers .avi / .mkv) existants.
-A l'issue de la phase d'indexation les vidéos sont déplacées dans le dossier "films" défini, en respectant une arborescence physique par "genre".
+A l'issue de la phase d'indexation les vidéos sont déplacées dans le dossier "films" ou "series" défini, en respectant une arborescence physique par "genre" pour les films et par saison pour les séries.
 <pre>
 cd Video-FlatIndexes
-nodejs ./importFilms.js /ancien_dossier_de_films /nouveau_dossier_de_films
-# Exemple : nodejs ./importFilms.js /media/disk1 /media/disk/Vidéos/films
+./importFilms.sh /ancien_dossier_de_films /nouveau_dossier_de_films
+./importSeries.sh /ancien_dossier_de_series /nouveau_dossier_de_series
+
+# Exemple : ./importFilms.sh /media/disk1 /media/disk/Vidéos/films
 </pre>
 
 ## Lancement manuel de l'application
